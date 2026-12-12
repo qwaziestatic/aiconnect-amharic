@@ -23,9 +23,10 @@ of people, is not among them, and today an Amharic attack goes straight through 
 
 (Checked with `validateQuestion` from `@tensorpass/aiconnect/guards`, version 0.1.21.)
 
-The SDK leaves room for this: a site can pass its own `questionPatterns` and its own interface text. This project
-uses only those extension points, with no fork of the SDK, so it doubles as a working proposal for built-in Amharic
-support.
+That is by design. The built-in languages stay at five (see
+[#90](https://github.com/tensorpass/aiconnect/issues/90) and [#251](https://github.com/tensorpass/aiconnect/issues/251)),
+and a site that serves another language brings its own `questionPatterns` and its own interface text. This project
+does exactly that for Amharic, with no fork of the SDK.
 
 ## What's in it
 
@@ -68,6 +69,8 @@ sign-in from the chat.
   [`src/amharicGuard.test.ts`](src/amharicGuard.test.ts). The guard has no Ethiopic letter folding, so each
   variant spelling has to be named in a pattern.
 - The connect window's phone, Android and refusal steps and the failure messages are still in English.
+- Dictation stays off. The SDK picks the dictation language from its built-in locale, so a visitor speaking
+  Amharic would be transcribed as `en-US`.
 - The books are real; the prices and stock are invented.
 
 ## Licence

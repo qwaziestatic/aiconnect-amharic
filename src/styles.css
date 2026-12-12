@@ -1,0 +1,140 @@
+:root {
+  --ink: #1f1a14;
+  --muted: #6b6257;
+  --paper: #faf6ef;
+  --card: #ffffff;
+  --line: #e7dfd2;
+  --accent: #0f6b4f;
+  --sold: #a33b2b;
+  font-family: 'Noto Sans Ethiopic', 'Nyala', 'Abyssinica SIL', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+body {
+  margin: 0;
+}
+
+.shop-header,
+main,
+.shop-footer {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.shop-header {
+  padding-top: 2.5rem;
+}
+
+.shop-header h1 {
+  margin: 0;
+  font-size: 2.25rem;
+  color: var(--accent);
+}
+
+.shop-header p {
+  margin: 0.25rem 0 0;
+  color: var(--muted);
+}
+
+.search {
+  display: grid;
+  gap: 0.35rem;
+  margin-top: 2rem;
+  font-weight: 600;
+}
+
+.search input {
+  font: inherit;
+  font-weight: 400;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.6rem;
+  background: var(--card);
+}
+
+.hint {
+  margin: 0.4rem 0 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.books {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+}
+
+.book {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.book h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.book p {
+  margin: 0.2rem 0 0;
+}
+
+.author {
+  font-weight: 600;
+}
+
+.genres,
+.blurb {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.price {
+  margin-top: auto !important;
+  padding-top: 0.6rem;
+  font-weight: 700;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stock {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+}
+
+.stock.in {
+  color: var(--accent);
+  background: #e3f2ec;
+}
+
+.stock.out {
+  color: var(--sold);
+  background: #f7e4e0;
+}
+
+.empty {
+  color: var(--muted);
+}
+
+.shop-footer {
+  margin-top: 3rem;
+  padding-bottom: 6rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.shop-footer a {
+  color: var(--accent);
+}

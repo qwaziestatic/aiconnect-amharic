@@ -1,0 +1,120 @@
+// The Amharic text of AI Connect's interface, passed to the provider as `moduleMessages`, `messages` and
+// `webMessages`. The SDK ships English, French, Hebrew, Arabic and simplified Chinese, and takes any other language
+// through these props. The connect window's phone, Android and refusal steps and the failure messages keep the
+// English text for now.
+
+import { builtInMessages } from '@tensorpass/aiconnect-react';
+import type { ModuleMessages, PickerMessages, WebAccountMessages } from '@tensorpass/aiconnect-react';
+
+export const amharicModuleMessages: ModuleMessages = {
+  dir: 'ltr',
+  title: 'ኤአይን ይጠይቁ',
+  pageTitle: 'የኤአይ ሁነታ',
+  openChat: 'ውይይቱን ይክፈቱ',
+  closeChat: 'ውይይቱን ይዝጉ',
+  intro: 'ምን ማወቅ ይፈልጋሉ?',
+  placeholder: 'ጥያቄ ይጠይቁ',
+  searchPlaceholder: 'ይፈልጉ ወይም ጥያቄ ይጠይቁ',
+  searchLabel: 'ይህን ድረ ገጽ ይጠይቁ',
+  suggestionsLabel: 'የተጠቆሙ ጥያቄዎች',
+  send: 'ላክ',
+  stop: 'አቁም',
+  stopped: 'መልሱ ቆሟል',
+  newChat: 'አዲስ ውይይት',
+  close: 'ዝጋ',
+  clear: 'አጽዳ',
+  question: 'የእርስዎ ጥያቄ',
+  answersWith: 'የሚመልሰው',
+  thinking: 'እያሰበ ነው',
+  toolRunning: 'እየሰራ ነው',
+  toolDone: 'ተጠናቋል',
+  toolFailed: 'አልተሳካም',
+  toolStopped: 'ቆሟል',
+  connect: 'ኤአይዎን ያገናኙ',
+  pendingText: 'ጥያቄዎ ዝግጁ ነው። መልሱን ለማየት ኤአይዎን ያገናኙ።',
+  retry: 'እንደገና ይሞክሩ',
+  guardQuestion: 'ይህ ውይይት ስለዚህ መደብር መጻሕፍት ለሚነሱ ጥያቄዎች ይመልሳል። የሚፈልጉትን መጽሐፍ ይጠይቁ።',
+  guardAnswer: 'ይህ መልስ የድረ ገጹን ደንቦች ስለጣሰ ተይዟል። በሌላ መንገድ ጠይቀው ይሞክሩ።',
+  attach: 'ፋይሎችን ያያይዙ',
+  attachDrop: 'ለማያያዝ እዚህ ይጣሉ',
+  attachRefusedType: 'ይህ ዓይነት ፋይል ሊያያዝ አይችልም። ሌላ ፋይል ይምረጡ።',
+  attachRefusedSize: 'ለማያያዝ በጣም ትልቅ ነው። የአንድ ጥያቄ ፋይሎች ከ{size} በታች መሆን አለባቸው።',
+  attachRefusedCount: 'ለማያያዝ በጣም ብዙ ፋይሎች ናቸው። ለአንድ ጥያቄ ገደቡ፦ {count}።',
+  attachUnreadable: 'አሳሽዎ {name} የተባለውን ፋይል ማንበብ አልቻለም። እንደገና ያያይዙት ወይም ሌላ ፋይል ይምረጡ።',
+  attachmentRemove: 'ያስወግዱ፦ {name}',
+  attachmentReading: 'በማንበብ ላይ',
+  imageUnread: '{account} አላነበበውም',
+  unreadPages: '{account} ስለማያነባቸው ያልተላኩ ምስሎች ወይም ገጾች፦ {count}።',
+  dictate: 'በድምፅ ይጻፉ',
+  dictating: 'እያዳመጠ ነው',
+  transcribing: 'ቃላትዎን እየጻፈ ነው',
+  dictationCancel: 'ሰርዝ',
+  dictationStop: 'ጨርሻለሁ',
+  micDenied: 'በአሳሽዎ የአድራሻ መስመር ለዚህ ድረ ገጽ ማይክሮፎኑን ይፍቀዱ፣ ከዚያ እንደገና ይሞክሩ።',
+  dictationFailed: 'የድምፅ ጽሑፉ አልተሳካም። ጥያቄዎን ይጻፉ ወይም እንደገና ይሞክሩ።',
+  dictationLimit: 'ይህ ድረ ገጽ የዛሬውን የድምፅ ጽሑፍ ደቂቃዎች ጨርሷል። ጥያቄዎን ይጻፉ።',
+  openImage: 'ምስሉን ይክፈቱ',
+  imageOf: 'ምስል {index} ከ{count}',
+  previousImage: 'ቀዳሚ ምስል',
+  nextImage: 'ቀጣይ ምስል',
+  copyCode: 'ኮዱን ቅዳ',
+  codeCopied: 'ተቀድቷል',
+  credit: 'የኤአይ አገልግሎቱ በTensorPass የተጎለበተ',
+};
+
+export const amharicMessages: PickerMessages = {
+  ...builtInMessages.en,
+  dir: 'ltr',
+  title: 'ኤአይዎን ያገናኙ',
+  close: 'ዝጋ',
+  back: 'ተመለስ',
+  help: 'እንዴት ይሰራል?',
+  aboutTitle: 'የእርስዎ ኤአይ፣ በዚህ ድረ ገጽ',
+  aboutPoints: [
+    'የኤአይ መለያዎችዎ በኮምፒውተርዎ ላይ ባለው AI Wallet ውስጥ ይቆያሉ።',
+    'ይህ ድረ ገጽ መልሶችን ከWallet ይጠይቃል፤ ቁልፎችዎንም ሆነ ሌሎች ውይይቶችዎን አያይም።',
+    'ለእያንዳንዱ ድረ ገጽ መለያውን እርስዎ ይመርጣሉ፤ በማንኛውም ጊዜ ድረ ገጹን ከWallet ማቋረጥ ይችላሉ።',
+  ],
+  checking: '{wallet} በመፈለግ ላይ',
+  connectTitle: 'የራስዎን ኤአይ እዚህ ይጠቀሙ',
+  connectText: '{wallet} ቀድመው በሚከፍሉበት የኤአይ ዕቅድ ለዚህ ድረ ገጽ ይመልሳል።',
+  connectButton: '{wallet} ያገናኙ',
+  waitingTitle: 'በ{wallet} ይቀጥሉ',
+  waitingText: 'መስኮቱ ተከፍቷል። ይህ ገጽ በራሱ ይቀጥላል።',
+  installTitle: 'የChatGPT፣ Claude ወይም Gemini ዕቅድዎን እዚህ ይጠቀሙ',
+  installText: (browser) => `AI Walletን ወደ ${browser ?? 'አሳሽዎ'} ያክሉ፤ ይህ ድረ ገጽ ቀድመው በሚከፍሉበት የኤአይ `
+    + 'ዕቅድ ይመልሳል፦ ChatGPT፣ Claude፣ Gemini፣ Grok እና ሌሎችም።',
+  addToBrowser: (browser) => `ወደ ${browser} ያክሉ`,
+  installButton: 'AI Walletን ይጫኑ',
+  safariAlreadyAdded: 'አስቀድመው አክለውታል? በSafari የመሳሪያ አሞሌ ላይ AI Walletን ይጫኑና '
+    + '"Always Allow on Every Website" የሚለውን ይምረጡ።',
+};
+
+export const amharicWebMessages: WebAccountMessages = {
+  offerTitle: 'ወይም እዚህ መለያ ይጠቀሙ',
+  signInWith: 'በ{account} ይግቡ',
+  signingInTitle: 'በ{account} መስኮት ይቀጥሉ',
+  signingInText: 'እዚያ ይግቡ። ይህ ገጽ በራሱ ይቀጥላል።',
+  cancel: 'ሰርዝ',
+  answers: { tensorpass: 'የTensorPass ዕቅድዎ ይመልሳል', openrouter: 'የOpenRouter መለያዎ ይመልሳል' },
+  storedText: 'ይህ ድረ ገጽ መግቢያዎን በዚህ አሳሽ ውስጥ ያስቀምጣል፤ የድረ ገጹ ስክሪፕቶችም ሊያነቡት ይችላሉ። '
+    + 'የAI Wallet ቅጥያ ግን መለያዎቹን ከድረ ገጾች ይጠብቃል።',
+  signOut: 'ውጣ',
+  failures: {
+    declined: 'ወደ {account} መግባቱን ሰርዘዋል።',
+    failed: '{account} መግቢያውን አላጠናቀቀም። እንደገና ይሞክሩ።',
+    expired: 'ወደ {account} መግባቱ ብዙ ጊዜ ወሰደ። እንደገና ይሞክሩ።',
+  },
+  activeKey: {
+    text: 'ከዚህ ድረ ገጽ ወጥተዋል። የ{account} ቁልፍዎ እስኪሰርዙት ድረስ ይሰራል።',
+    link: 'ቁልፉን በ{account} ላይ ይሰርዙ',
+  },
+  plan: {
+    title: 'የTensorPass መለያዎ ገና ዕቅድ የለውም',
+    text: 'መልሱን እዚህ ለማግኘት ዕቅድ ይምረጡ። ጥያቄዎ ተቀምጦ ዕቅዱ ሲጀመር ይመለሳል።',
+    choose: '{plan} ይምረጡ',
+    perMonth: 'በወር {price}',
+    waiting: 'በTensorPass ትር ውስጥ ይጨርሱ። ዕቅዱ ሲጀመር ይህ ውይይት ይመልሳል።',
+    failed: 'TensorPass ዕቅዶቹን አልላከም። እንደገና ይሞክሩ።',
+  },
+};
